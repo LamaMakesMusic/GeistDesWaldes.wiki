@@ -1,4 +1,1929 @@
-# Factory Commands
-_Automatically created list of all commands of the &quot;Geist des Waldes&quot; Disord/Twitch Bot._
+ # Factory Commands 
+ _Built-in commands of the 'Geist des Waldes' Disord/Twitch Bot._ 
 
-<h3>admin</h3><p index="000"><h5>!admin discord GetDefaultTextChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the bots currently set default discord text channel.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="001"><h5>!admin discord GetDefaultVoiceChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the bots currently set default discord voice channel.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="002"><h5>!admin discord SetDefaultTextChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets the bots default discord text channel.</span><ul>Parameters<li><span>ITextChannel </span><span>textChannel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="003"><h5>!admin discord SetDefaultVoiceChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets the bots default discord voice channel.</span><ul>Parameters<li><span>IVoiceChannel </span><span>voiceChannel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="004"><h5>!admin general GetCommandCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently set command cooldown.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="005"><h5>!admin general GetCommandPrefix<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently set command prefix.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="006"><h5>!admin general GetPollPrefix<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently set poll vote prefix.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="007"><h5>!admin general SetCommandCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets command cooldown for users in seconds.</span><ul>Parameters<li><span>Double </span><span>seconds </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="008"><h5>!admin general SetCommandPrefix<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets the command prefix to the specified character.</span><ul>Parameters<li><span>Char </span><span>prefix </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="009"><h5>!admin general SetPollPrefix<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets the poll vote prefix to the specified character.</span><ul>Parameters<li><span>Char </span><span>prefix </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="010"><h5>!admin Restart<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Restarts the server.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="011"><h5>!admin twitch actions AddIntervalAction<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds livestream interval action.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li><li><span>String[] </span><span>commandsToExecute </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="012"><h5>!admin twitch actions GetIntervalAction<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets livestream interval action.</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>name </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="013"><h5>!admin twitch actions RemoveIntervalAction<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes livestream interval action.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="014"><h5>!admin twitch actions ShuffleActions<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Randomizes action order.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="015"><h5>!admin twitch actions SortActionsByName<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sorts action order by name.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="016"><h5>!admin twitch alerts GetFollowAlertCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets currently set cooldown for the follow alert in minutes.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="017"><h5>!admin twitch alerts SetFollowAlertCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets cooldown for the follow alert in minutes.</span><ul>Parameters<li><span>Int32 </span><span>minutes </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="018"><h5>!admin twitch GetTwitchChannelId<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently set Twitch Message Channel Id.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="019"><h5>!admin twitch GetTwitchChannelName<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently set twitch channel to which the bot should join.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="020"><h5>!admin twitch livestream GetActionIntervalMinMessages<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets minimum required chat messages between livestream actions.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="021"><h5>!admin twitch livestream GetActionIntervalMinMinutes<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets minimum required minutes between livestream actions.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="022"><h5>!admin twitch livestream GetLivestreamOneShotWindow<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets currently set time window (minutes) in which the one shot events for livestreams can be triggered.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="023"><h5>!admin twitch livestream SetActionIntervalMinMessages<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets minimum required chat messages between livestream actions.</span><ul>Parameters<li><span>Int32 </span><span>messages </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="024"><h5>!admin twitch livestream SetActionIntervalMinMinutes<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets minimum required minutes between livestream actions.</span><ul>Parameters<li><span>Int32 </span><span>minutes </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="025"><h5>!admin twitch livestream SetLivestreamOneShotWindow<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets time window (minutes) in which the one shot events for livestreams can be triggered.</span><ul>Parameters<li><span>Int32 </span><span>minutes </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="026"><h5>!admin twitch points GetActiveChatterWindow<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets currently set time window (minutes) in which user has to chat in order to be active.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="027"><h5>!admin twitch points GetBonusPoints<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets currently set bonus points for active chatters.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="028"><h5>!admin twitch points GetPointsPerMonitorInterval<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets currently set twitch points a viewer gets each monitor interval.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="029"><h5>!admin twitch points SetActiveChatterWindow<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets time window (minutes) in which user has to chat in order to be active.</span><ul>Parameters<li><span>Int32 </span><span>minutes </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="030"><h5>!admin twitch points SetBonusPoints<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets bonus points for active chatters.</span><ul>Parameters<li><span>Int32 </span><span>points </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="031"><h5>!admin twitch points SetPointsPerMonitorInterval<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets twitch points a viewer gets each monitor interval.</span><ul>Parameters<li><span>Int32 </span><span>points </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="032"><h5>!admin twitch ResetTwitchChannelId<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Generates a new Twitch Message Channel Id. (Breaks events that reference the current id!)</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="033"><h5>!admin twitch SetTwitchChannelName<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets the twitch channel to which the bot should join.</span><ul>Parameters<li><span>String </span><span>channelName </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>Announcement</h3><p index="034"><h5>!Announcement<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sends a twitch announcement.</span><ul>Parameters<li><span>String </span><span>message </span><span></span></li><li><span>[Optional] </span><span>TwitchAnnouncementColorOption </span><span>color </span><span>(Primary=0, Blue=1, Green=2, Orange=3, Purple=4)</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>audio</h3><p index="035"><h5>!audio join<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lets the bot join a voice channel.</span><ul>Parameters<li><span>[Optional] </span><span>IVoiceChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="036"><h5>!audio leave<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lets the bot leave the current voice channel.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="037"><h5>!audio play<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Play an audio file in the joined voice channel.</span><ul>Parameters<li><span>String </span><span>urlOrLocalPath </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="038"><h5>!audio playRandom<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Plays a random audiofile in the joined voice channel.</span><ul>Parameters<li><span>String[] </span><span>audioFiles </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>birthday::birthdays</h3><p index="039"><h5>!birthday::birthdays add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds user&#x27;s birthday to the calendar.</span><ul>Parameters<li><span>DateTime </span><span>date </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="040"><h5>!birthday::birthdays add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds birthday entry for provided user.</span><ul>Parameters<li><span>IUser </span><span>user </span><span></span></li><li><span>DateTime </span><span>date </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="041"><h5>!birthday::birthdays callback get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets provided birthday callback.</span><ul>Parameters<li><span>BehaviourAction </span><span>behaviourType </span><span>(StartCallback=0, EndCallback=1)</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="042"><h5>!birthday::birthdays callback set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets provided birthday callback.</span><ul>Parameters<li><span>BehaviourAction </span><span>behaviourType </span><span>(StartCallback=0, EndCallback=1)</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="043"><h5>!birthday::birthdays callback test<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Excecutes provided birthday callback.</span><ul>Parameters<li><span>BehaviourAction </span><span>behaviourType </span><span>(StartCallback=0, EndCallback=1)</span></li><li><span>[Optional] </span><span>String[] </span><span>additionalParameters </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="044"><h5>!birthday::birthdays get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets birthday entry for user.</span><ul>Parameters<li><span>[Optional] </span><span>IUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="045"><h5>!birthday::birthdays next<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists upcoming birthday(s).</span><ul>Parameters<li><span>[Optional] </span><span>Int32 </span><span>entries </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="046"><h5>!birthday::birthdays remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes user&#x27;s birthday from the calendar.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="047"><h5>!birthday::birthdays remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes birthday entry of provided user.</span><ul>Parameters<li><span>IUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>callback::callbacks</h3><p index="048"><h5>!callback::callbacks discord clear<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Clears set callback action!</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="049"><h5>!callback::callbacks discord get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Shows currently set callback action.</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="050"><h5>!callback::callbacks discord set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets new callback action, overwriting the current action!</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="051"><h5>!callback::callbacks discord SetChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Changes channel of existing callback.</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li><li><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="052"><h5>!callback::callbacks discord SetEmbed<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Should callback messages be embedded?</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li><li><span>Boolean </span><span>embed </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="053"><h5>!callback::callbacks discord test<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Tests execution of the given callback.</span><ul>Parameters<li><span>DiscordCallbackTypes </span><span>callbackType </span><span>(OnClientReady=0, OnUserJoinedGuild=1)</span></li><li><span>[Optional] </span><span>String[] </span><span>additionalParameters </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="054"><h5>!callback::callbacks twitch clear<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Clears set callback action!</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="055"><h5>!callback::callbacks twitch get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Shows currently set callback action.</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="056"><h5>!callback::callbacks twitch set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets new callback action, overwriting the current action!</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="057"><h5>!callback::callbacks twitch SetChannel<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Changes channel of existing callback.</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li><li><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="058"><h5>!callback::callbacks twitch SetEmbed<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Should callback messages be embedded?</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li><li><span>Boolean </span><span>embed </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="059"><h5>!callback::callbacks twitch test<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Tests execution of the given callback.</span><ul>Parameters<li><span>TwitchCallbackTypes </span><span>callbackType </span><span>(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)</span></li><li><span>[Optional] </span><span>String[] </span><span>additionalParameters </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>category::categories</h3><p index="060"><h5>!category::categories<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists existing categories.</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>categoryName </span><span>Category Name</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li></ul></p><p index="061"><h5>!category::categories add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Creates a new category.</span><ul>Parameters<li><span>String </span><span>categoryName </span><span>The name of the category</span></li><li><span>[Optional] </span><span>Single </span><span>cooldown </span><span>Cooldown in Seconds</span></li><li><span>[Optional] </span><span>Int32 </span><span>fee </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="062"><h5>!category::categories lock<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>(Un-/locks a category, blocking it from execution.</span><ul>Parameters<li><span>String </span><span>categoryName </span><span>The name of the category</span></li><li><span>Boolean </span><span>categoryLocked </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="063"><h5>!category::categories remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Deletes an existing category.</span><ul>Parameters<li><span>String </span><span>categoryName </span><span>The name of the category</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="064"><h5>!category::categories SetCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits an existing category.</span><ul>Parameters<li><span>String </span><span>categoryName </span><span>The name of the category</span></li><li><span>Single </span><span>cooldown </span><span>New Cooldown in Seconds</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="065"><h5>!category::categories SetFee<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits an existing category.</span><ul>Parameters<li><span>String </span><span>categoryName </span><span>The name of the category</span></li><li><span>Int32 </span><span>fee </span><span>New Fee</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>channel::channels</h3><p index="066"><h5>!channel::channels SetName<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets Discord Text/Voice Channel Name.</span><ul>Parameters<li><span>UInt64 </span><span>channelId </span><span>The affected channel id.</span></li><li><span>String </span><span>newName </span><span>The new channel name.</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="067"><h5>!channel::channels SetTopic<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets Discord Text Channel Topic.</span><ul>Parameters<li><span>UInt64 </span><span>channelId </span><span>The affected channel Id.</span></li><li><span>String </span><span>newTopic </span><span>The new channel topic.</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>command::commands</h3><p index="068"><h5>!command::commands<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists existing custom commands.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="069"><h5>!command::commands add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Creates a new command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>String </span><span>category </span><span>Category</span></li><li><span>[Optional] </span><span>Boolean </span><span>embed </span><span>Embed on execution?</span></li><li><span>[Optional] </span><span>Single </span><span>cooldown </span><span>Cooldown in Seconds</span></li><li><span>[Optional] </span><span>Int32 </span><span>fee </span><span>Price</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="070"><h5>!command::commands remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes an existing command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="071"><h5>!command::commands SetActions<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits actions of custom command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>[Optional] </span><span>String[] </span><span>commands </span><span>New actions(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="072"><h5>!command::commands SetCategory<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds or removes category to/from custom command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>String </span><span>categoryName </span><span>Category</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="073"><h5>!command::commands SetCooldown<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits an existing cooldown of custom command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>Single </span><span>cooldown </span><span>New Cooldown in Seconds</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="074"><h5>!command::commands SetEmbed<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Whether this command should be embedded on execution.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>Boolean </span><span>embed </span><span>Use embedding?</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="075"><h5>!command::commands SetFee<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits an existing cooldown of custom command.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>Int32 </span><span>fee </span><span>New Fee</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="076"><h5>!command::commands SetShowInfo<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Whether this command should be embedded on execution.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li><li><span>Boolean </span><span>showInfo </span><span>Show Command info?</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>counter::counters</h3><p index="077"><h5>!counter::counters<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists existing counters.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="078"><h5>!counter::counters add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Creates a new counter.</span><ul>Parameters<li><span>String </span><span>counterName </span><span>The name of the counter</span></li><li><span>[Optional] </span><span>String </span><span>counterText </span><span>Text to embedd the counter into. e.g. &quot;I ate {x} fish, today!&quot;</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="079"><h5>!counter::counters edit<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits existing counter description.</span><ul>Parameters<li><span>String </span><span>counterName </span><span>The name of the counter</span></li><li><span>String </span><span>newDescription </span><span>The new description.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="080"><h5>!counter::counters remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes an existing counter.</span><ul>Parameters<li><span>String </span><span>counterName </span><span>The name of the counter</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="081"><h5>!counter::counters set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets existing counter to value.</span><ul>Parameters<li><span>String </span><span>counterName </span><span>The name of the counter</span></li><li><span>Int32 </span><span>counterValue </span><span>The value the counter will be set to.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 1D, 0h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>echo</h3><p index="082"><h5>!echo<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Repeats a message.</span><ul>Parameters<li><span>String </span><span>textToEcho </span><span>The text to repeat.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>echoFooter</h3><p index="083"><h5>!echoFooter<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Repeats Message as a footer.</span><ul>Parameters<li><span>String </span><span>textToEcho </span><span>The text to repeat.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>echoTitle</h3><p index="084"><h5>!echoTitle<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Repeats Message as a Title.</span><ul>Parameters<li><span>String </span><span>textToEcho </span><span>The text to repeat.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>event::events</h3><p index="085"><h5>!event::events<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists action events by name.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="086"><h5>!event::events add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Schedules a new action event.</span><ul>Parameters<li><span>RepetitionOption </span><span>repeat </span><span>Repetition Option(Once=0, Daily=1, Weekly=2, Monthly=3, Yearly=4, Minutely=5, Hourly=6)</span></li><li><span>DateTime </span><span>executeAt </span><span>That date the event is being executed.</span></li><li><span>String </span><span>eventTitle </span><span>The event name.</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="087"><h5>!event::events addTimer<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Schedules a new timer event.</span><ul>Parameters<li><span>Single </span><span>durationInSeconds </span><span>Duration in seconds.</span></li><li><span>String </span><span>name </span><span>The timer name.</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="088"><h5>!event::events get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets action event info by name.</span><ul>Parameters<li><span>String </span><span>eventName </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="089"><h5>!event::events remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes an action event from the schedule.</span><ul>Parameters<li><span>String </span><span>eventName </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="090"><h5>!event::events set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets action event infos by name.</span><ul>Parameters<li><span>String </span><span>eventName </span><span></span></li><li><span>DateTime </span><span>newDate </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>flickr</h3><p index="091"><h5>!flickr<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets a picture with a certain keyword from flickr.</span><ul>Parameters<li><span>String </span><span>keyword </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>followtime</h3><p index="092"><h5>!followtime<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints time the user has followed the channel.</span><ul>Parameters<li><span>[Optional] </span><span>IUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>help</h3><p index="093"><h5>!help<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists available commands.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="094"><h5>!help<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists detailed info for given command or group.</span><ul>Parameters<li><span>String </span><span>commandName </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>holiday::holidays</h3><p index="095"><h5>!holiday::holidays behaviour::behaviours<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span></span><ul>Parameters<li><span>[Optional] </span><span>Int32 </span><span>maxEntries </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="096"><h5>!holiday::holidays behaviour::behaviours get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets holiday behaviour set for provided holiday.</span><ul>Parameters<li><span>String </span><span>holidayName </span><span>Name of the holiday</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="097"><h5>!holiday::holidays behaviour::behaviours remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes holiday behaviour of provided holiday.</span><ul>Parameters<li><span>String </span><span>holidayName </span><span>Name of the holiday</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="098"><h5>!holiday::holidays behaviour::behaviours set<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets holiday behaviour for provided holiday.</span><ul>Parameters<li><span>String </span><span>holidayName </span><span>Name of the holiday</span></li><li><span>BehaviourAction </span><span>behaviourType </span><span>(StartCallback=0, EndCallback=1)</span></li><li><span>String[] </span><span>commands </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="099"><h5>!holiday::holidays is<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Is the provided day a holiday?</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>day </span><span>Default is today.</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="100"><h5>!holiday::holidays next<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Get the upcoming holiday.</span><ul>Parameters<li><span>[Optional] </span><span>Int32 </span><span>entries </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>jointime</h3><p index="101"><h5>!jointime<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints time user has been part of the guild.</span><ul>Parameters<li><span>[Optional] </span><span>SocketUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>layout::layouts</h3><p index="102"><h5>!layout::layouts channel::channels add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds channel layout to an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>String[] </span><span>channelIds </span><span>ChannelId Array(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="103"><h5>!layout::layouts channel::channels get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets channel layout of an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="104"><h5>!layout::layouts channel::channels list<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists set channels of existing layout template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="105"><h5>!layout::layouts channel::channels map::maps add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds a map to a channel in an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>String </span><span>channelId </span><span>ChannelId</span></li><li><span>LayoutTargetOption </span><span>layoutTarget </span><span>(ChannelName=0, ChannelTopic=1)</span></li><li><span>IndexValuePair[] </span><span>maps </span><span>{index|value}(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="106"><h5>!layout::layouts channel::channels map::maps get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets a map of a channel in an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>String </span><span>channelId </span><span>ChannelId</span></li><li><span>LayoutTargetOption </span><span>layoutTarget </span><span>(ChannelName=0, ChannelTopic=1)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="107"><h5>!layout::layouts channel::channels map::maps remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes a map from a channel in an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>String </span><span>channelId </span><span>ChannelId</span></li><li><span>LayoutTargetOption </span><span>layoutTarget </span><span>(ChannelName=0, ChannelTopic=1)</span></li><li><span>IndexValuePair[] </span><span>maps </span><span>{index|value}(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="108"><h5>!layout::layouts channel::channels remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes channel layout from an existing template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of existing template</span></li><li><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="109"><h5>!layout::layouts template::templates<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists all existing layout templates.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="110"><h5>!layout::layouts template::templates active<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets the currently active template.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="111"><h5>!layout::layouts template::templates apply<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Applies provided layout.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of the template</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="112"><h5>!layout::layouts template::templates create<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Creates new layout template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of the template</span></li><li><span>[Optional] </span><span>Boolean </span><span>autofillChannels </span><span></span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="113"><h5>!layout::layouts template::templates get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Gets layout template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of the template</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="114"><h5>!layout::layouts template::templates remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes layout template.</span><ul>Parameters<li><span>String </span><span>name </span><span>Name of the template</span></li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="115"><h5>!layout::layouts template::templates revert<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Reverts currently active template.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>point::points</h3><p index="116"><h5>!point::points<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints the amount of currency a user has.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="117"><h5>!point::points add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds currency to a User.</span><ul>Parameters<li><span>Int32 </span><span>amount </span><span></span></li><li><span>[Optional] </span><span>IUser </span><span>targetUser </span><span></span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="118"><h5>!point::points ClearMessage<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Resets &#x27;ToString&#x27; - Message.</span><ul>Parameters<li><span>ToStringType </span><span>type </span><span>(Points=0, NotEnough=1, Transfer=2)</span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="119"><h5>!point::points get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints the amount of currency a specified user has.</span><ul>Parameters<li><span>IUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="120"><h5>!point::points GetMessage<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Returns &#x27;ToString&#x27; - Message.</span><ul>Parameters<li><span>ToStringType </span><span>type </span><span>(Points=0, NotEnough=1, Transfer=2)</span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="121"><h5>!point::points remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes currency from a User.</span><ul>Parameters<li><span>Int32 </span><span>amount </span><span></span></li><li><span>[Optional] </span><span>IUser </span><span>targetUser </span><span></span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="122"><h5>!point::points SetMessage<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sets &#x27;ToString&#x27; - Message.</span><ul>Parameters<li><span>ToStringType </span><span>type </span><span>(Points=0, NotEnough=1, Transfer=2)</span></li><li><span>String </span><span>toStringMessage </span><span></span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="123"><h5>!point::points transfer<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Transfers an amount of currency to another user.</span><ul>Parameters<li><span>Int32 </span><span>amount </span><span></span></li><li><span>IUser </span><span>targetUser </span><span></span></li></ul><ul>Preconditions<li>GeistDesWaldes.Attributes.RequireForestUser</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>poll::polls</h3><p index="124"><h5>!poll::polls<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Lists running polls.</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>name </span><span></span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="125"><h5>!poll::polls start<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Starts a new poll.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li><li><span>String </span><span>description </span><span></span></li><li><span>String[] </span><span>voteOptions </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="126"><h5>!poll::polls stop<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Stops a running poll.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li><li><span>[Optional] </span><span>IChannel </span><span>channel </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="127"><h5>!poll::polls vote<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Dummy Method for Vote Permission Check</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>quote::quotes::citation::citations</h3><p index="128"><h5>!quote::quotes::citation::citations<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Returns a random quote.</span><ul>Parameters<li><span>[Optional] </span><span>IUser </span><span>author </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li></ul></p><p index="129"><h5>!quote::quotes::citation::citations add<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds a new quote.</span><ul>Parameters<li><span>IUser </span><span>author </span><span></span></li><li><span>String </span><span>content </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li></ul></p><p index="130"><h5>!quote::quotes::citation::citations edit<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits a quote.</span><ul>Parameters<li><span>Int32 </span><span>quoteId </span><span></span></li><li><span>String </span><span>newContent </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><p index="131"><h5>!quote::quotes::citation::citations find<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Finds a quote based on keywords.</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>content </span><span></span></li><li><span>[Optional] </span><span>IUser </span><span>author </span><span></span></li><li><span>[Optional] </span><span>Nullable`1 </span><span>date </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li></ul></p><p index="132"><h5>!quote::quotes::citation::citations get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Returns a quote by ID.</span><ul>Parameters<li><span>Int32 </span><span>quoteId </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li></ul></p><p index="133"><h5>!quote::quotes::citation::citations remove<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Removes a quote.</span><ul>Parameters<li><span>Int32 </span><span>citationID </span><span></span></li></ul><ul>Preconditions<li>Twitch Follower</li><li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li></ul></p><h3>random</h3><p index="134"><h5>!random<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints a randomly selected parameter.</span><ul>Parameters<li><span>String[] </span><span>parameters </span><span>(e.g. &quot;a;b;c;d&quot;)</span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>SetWatchtime</h3><p index="135"><h5>!SetWatchtime<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Edits watchtime of a user.</span><ul>Parameters<li><span>Double </span><span>timeInHours </span><span></span></li><li><span>[Optional] </span><span>IUser </span><span>targetUser </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>Shoutout</h3><p index="136"><h5>!Shoutout<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Sends a twitch shoutout.</span><ul>Parameters<li><span>IUser </span><span>user </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>statistic::statistics</h3><p index="137"><h5>!statistic::statistics command::commands create<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Adds statistic about called commands.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li><li><span>DateTime </span><span>start </span><span></span></li><li><span>DateTime </span><span>end </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="138"><h5>!statistic::statistics command::commands delete<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Deletes statistic about called commands.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="139"><h5>!statistic::statistics command::commands get<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Get statistics for called commands.</span><ul>Parameters<li><span>[Optional] </span><span>String </span><span>name </span><span></span></li><li><span>[Optional] </span><span>Boolean </span><span>includeInactive </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><p index="140"><h5>!statistic::statistics command::commands startRecording<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Starts statistic about called commands.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><p index="141"><h5>!statistic::statistics command::commands stopRecording<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Stops statistic about called commands.</span><ul>Parameters<li><span>String </span><span>name </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>SyncStreamCalendar</h3><p index="142"><h5>!SyncStreamCalendar<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Reads the stream calendar and writes it to the respective discord channel.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li><li>User Permission: &#x27;Administrator&#x27;</li><li>User Permission: &#x27;ManageChannels&#x27;</li><li>Twitch Badge: &#x27;Broadcaster | Moderator&#x27;</li><li>Bot</li></ul></p><h3>today</h3><p index="143"><h5>!today<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints a random event that happened on this day.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>until</h3><p index="144"><h5>!until<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Returns the time until a certain date is reached.</span><ul>Parameters<li><span>DateTime </span><span>inputDate </span><span></span></li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>uptime</h3><p index="145"><h5>!uptime<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints time the stream has been online.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p><h3>watchtime</h3><p index="146"><h5>!watchtime<span> | &#x23F3; 0s | &#x1F4B0; 0</span><span></span></h5><span>Prints the summed up time a user has watched.</span><ul>Parameters<li>-</li></ul><ul>Preconditions<li>Time Joined: &#x27;0Y, 0M, 0D, 1h, 0m, 0s&#x27;</li><li>Twitch Follower</li><li>Bot</li></ul></p></body></html>
+ ## admin 
+
+ ### !admin discord GetDefaultTextChannel | ⏳ 0s | 💰 0 
+
+ _Gets the bots currently set default discord text channel._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin discord GetDefaultVoiceChannel | ⏳ 0s | 💰 0 
+
+ _Gets the bots currently set default discord voice channel._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin discord SetDefaultTextChannel | ⏳ 0s | 💰 0 
+
+ _Sets the bots default discord text channel._ 
+
+Parameters: 
+ 1.   **ITextChannel**  textChannel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin discord SetDefaultVoiceChannel | ⏳ 0s | 💰 0 
+
+ _Sets the bots default discord voice channel._ 
+
+Parameters: 
+ 1.   **IVoiceChannel**  voiceChannel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general GetCommandCooldown | ⏳ 0s | 💰 0 
+
+ _Gets the currently set command cooldown._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general GetCommandPrefix | ⏳ 0s | 💰 0 
+
+ _Gets the currently set command prefix._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general GetPollPrefix | ⏳ 0s | 💰 0 
+
+ _Gets the currently set poll vote prefix._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general SetCommandCooldown | ⏳ 0s | 💰 0 
+
+ _Sets command cooldown for users in seconds._ 
+
+Parameters: 
+ 1.   **Double**  seconds
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general SetCommandPrefix | ⏳ 0s | 💰 0 
+
+ _Sets the command prefix to the specified character._ 
+
+Parameters: 
+ 1.   **Char**  prefix
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin general SetPollPrefix | ⏳ 0s | 💰 0 
+
+ _Sets the poll vote prefix to the specified character._ 
+
+Parameters: 
+ 1.   **Char**  prefix
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin Restart | ⏳ 0s | 💰 0 
+
+ _Restarts the server._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch actions AddIntervalAction | ⏳ 0s | 💰 0 
+
+ _Adds livestream interval action._ 
+
+Parameters: 
+ 1.   **String**  name
+ 1.   **String[]**  commandsToExecute ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch actions GetIntervalAction | ⏳ 0s | 💰 0 
+
+ _Gets livestream interval action._ 
+
+Parameters: 
+ 1.  [Optional]  **String**  name
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch actions RemoveIntervalAction | ⏳ 0s | 💰 0 
+
+ _Removes livestream interval action._ 
+
+Parameters: 
+ 1.   **String**  name
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch actions ShuffleActions | ⏳ 0s | 💰 0 
+
+ _Randomizes action order._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch actions SortActionsByName | ⏳ 0s | 💰 0 
+
+ _Sorts action order by name._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch alerts GetFollowAlertCooldown | ⏳ 0s | 💰 0 
+
+ _Gets currently set cooldown for the follow alert in minutes._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch alerts SetFollowAlertCooldown | ⏳ 0s | 💰 0 
+
+ _Sets cooldown for the follow alert in minutes._ 
+
+Parameters: 
+ 1.   **Int32**  minutes
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch GetTwitchChannelId | ⏳ 0s | 💰 0 
+
+ _Gets the currently set Twitch Message Channel Id._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch GetTwitchChannelName | ⏳ 0s | 💰 0 
+
+ _Gets the currently set twitch channel to which the bot should join._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream GetActionIntervalMinMessages | ⏳ 0s | 💰 0 
+
+ _Gets minimum required chat messages between livestream actions._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream GetActionIntervalMinMinutes | ⏳ 0s | 💰 0 
+
+ _Gets minimum required minutes between livestream actions._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream GetLivestreamOneShotWindow | ⏳ 0s | 💰 0 
+
+ _Gets currently set time window (minutes) in which the one shot events for livestreams can be triggered._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream SetActionIntervalMinMessages | ⏳ 0s | 💰 0 
+
+ _Sets minimum required chat messages between livestream actions._ 
+
+Parameters: 
+ 1.   **Int32**  messages
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream SetActionIntervalMinMinutes | ⏳ 0s | 💰 0 
+
+ _Sets minimum required minutes between livestream actions._ 
+
+Parameters: 
+ 1.   **Int32**  minutes
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch livestream SetLivestreamOneShotWindow | ⏳ 0s | 💰 0 
+
+ _Sets time window (minutes) in which the one shot events for livestreams can be triggered._ 
+
+Parameters: 
+ 1.   **Int32**  minutes
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points GetActiveChatterWindow | ⏳ 0s | 💰 0 
+
+ _Gets currently set time window (minutes) in which user has to chat in order to be active._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points GetBonusPoints | ⏳ 0s | 💰 0 
+
+ _Gets currently set bonus points for active chatters._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points GetPointsPerMonitorInterval | ⏳ 0s | 💰 0 
+
+ _Gets currently set twitch points a viewer gets each monitor interval._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points SetActiveChatterWindow | ⏳ 0s | 💰 0 
+
+ _Sets time window (minutes) in which user has to chat in order to be active._ 
+
+Parameters: 
+ 1.   **Int32**  minutes
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points SetBonusPoints | ⏳ 0s | 💰 0 
+
+ _Sets bonus points for active chatters._ 
+
+Parameters: 
+ 1.   **Int32**  points
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch points SetPointsPerMonitorInterval | ⏳ 0s | 💰 0 
+
+ _Sets twitch points a viewer gets each monitor interval._ 
+
+Parameters: 
+ 1.   **Int32**  points
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch ResetTwitchChannelId | ⏳ 0s | 💰 0 
+
+ _Generates a new Twitch Message Channel Id. (Breaks events that reference the current id!)_ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !admin twitch SetTwitchChannelName | ⏳ 0s | 💰 0 
+
+ _Sets the twitch channel to which the bot should join._ 
+
+Parameters: 
+ 1.   **String**  channelName
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## Announcement 
+
+ ### !Announcement | ⏳ 0s | 💰 0 
+
+ _Sends a twitch announcement._ 
+
+Parameters: 
+ 1.   **String**  message
+ 1.  [Optional]  **TwitchAnnouncementColorOption**  color ( _(Primary=0, Blue=1, Green=2, Orange=3, Purple=4)_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## audio 
+
+ ### !audio join | ⏳ 0s | 💰 0 
+
+ _Lets the bot join a voice channel._ 
+
+Parameters: 
+ 1.  [Optional]  **IVoiceChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !audio leave | ⏳ 0s | 💰 0 
+
+ _Lets the bot leave the current voice channel._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !audio play | ⏳ 0s | 💰 0 
+
+ _Play an audio file in the joined voice channel._ 
+
+Parameters: 
+ 1.   **String**  urlOrLocalPath
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !audio playRandom | ⏳ 0s | 💰 0 
+
+ _Plays a random audiofile in the joined voice channel._ 
+
+Parameters: 
+ 1.   **String[]**  audioFiles ( _(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## birthday::birthdays 
+
+ ### !birthday::birthdays add | ⏳ 0s | 💰 0 
+
+ _Adds user's birthday to the calendar._ 
+
+Parameters: 
+ 1.   **DateTime**  date
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !birthday::birthdays add | ⏳ 0s | 💰 0 
+
+ _Adds birthday entry for provided user._ 
+
+Parameters: 
+ 1.   **IUser**  user
+ 1.   **DateTime**  date
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !birthday::birthdays callback get | ⏳ 0s | 💰 0 
+
+ _Gets provided birthday callback._ 
+
+Parameters: 
+ 1.   **BehaviourAction**  behaviourType ( _(StartCallback=0, EndCallback=1)_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !birthday::birthdays callback set | ⏳ 0s | 💰 0 
+
+ _Sets provided birthday callback._ 
+
+Parameters: 
+ 1.   **BehaviourAction**  behaviourType ( _(StartCallback=0, EndCallback=1)_ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !birthday::birthdays callback test | ⏳ 0s | 💰 0 
+
+ _Excecutes provided birthday callback._ 
+
+Parameters: 
+ 1.   **BehaviourAction**  behaviourType ( _(StartCallback=0, EndCallback=1)_ )
+ 1.  [Optional]  **String[]**  additionalParameters ( _(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !birthday::birthdays get | ⏳ 0s | 💰 0 
+
+ _Gets birthday entry for user._ 
+
+Parameters: 
+ 1.  [Optional]  **IUser**  user
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !birthday::birthdays next | ⏳ 0s | 💰 0 
+
+ _Lists upcoming birthday(s)._ 
+
+Parameters: 
+ 1.  [Optional]  **Int32**  entries
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !birthday::birthdays remove | ⏳ 0s | 💰 0 
+
+ _Removes user's birthday from the calendar._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !birthday::birthdays remove | ⏳ 0s | 💰 0 
+
+ _Removes birthday entry of provided user._ 
+
+Parameters: 
+ 1.   **IUser**  user
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## callback::callbacks 
+
+ ### !callback::callbacks discord clear | ⏳ 0s | 💰 0 
+
+ _Clears set callback action!_ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks discord get | ⏳ 0s | 💰 0 
+
+ _Shows currently set callback action._ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks discord set | ⏳ 0s | 💰 0 
+
+ _Sets new callback action, overwriting the current action!_ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks discord SetChannel | ⏳ 0s | 💰 0 
+
+ _Changes channel of existing callback._ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+ 1.   **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks discord SetEmbed | ⏳ 0s | 💰 0 
+
+ _Should callback messages be embedded?_ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+ 1.   **Boolean**  embed
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks discord test | ⏳ 0s | 💰 0 
+
+ _Tests execution of the given callback._ 
+
+Parameters: 
+ 1.   **DiscordCallbackTypes**  callbackType ( _(OnClientReady=0, OnUserJoinedGuild=1)_ )
+ 1.  [Optional]  **String[]**  additionalParameters ( _(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch clear | ⏳ 0s | 💰 0 
+
+ _Clears set callback action!_ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch get | ⏳ 0s | 💰 0 
+
+ _Shows currently set callback action._ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch set | ⏳ 0s | 💰 0 
+
+ _Sets new callback action, overwriting the current action!_ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.   **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch SetChannel | ⏳ 0s | 💰 0 
+
+ _Changes channel of existing callback._ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+ 1.   **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch SetEmbed | ⏳ 0s | 💰 0 
+
+ _Should callback messages be embedded?_ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+ 1.   **Boolean**  embed
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !callback::callbacks twitch test | ⏳ 0s | 💰 0 
+
+ _Tests execution of the given callback._ 
+
+Parameters: 
+ 1.   **TwitchCallbackTypes**  callbackType ( _(OnStreamStart=0, OnStreamUpdate=1, OnStreamEnd=2, OnFollow=3, OnUserIntro=4, OnStreamStartOneShot=5, OnStreamEndOneShot=6, OnRaid=7)_ )
+ 1.  [Optional]  **String[]**  additionalParameters ( _(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## category::categories 
+
+ ### !category::categories | ⏳ 0s | 💰 0 
+
+ _Lists existing categories._ 
+
+Parameters: 
+ 1.  [Optional]  **String**  categoryName ( _Category Name_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+
+
+ ### !category::categories add | ⏳ 0s | 💰 0 
+
+ _Creates a new category._ 
+
+Parameters: 
+ 1.   **String**  categoryName ( _The name of the category_ )
+ 1.  [Optional]  **Single**  cooldown ( _Cooldown in Seconds_ )
+ 1.  [Optional]  **Int32**  fee
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !category::categories lock | ⏳ 0s | 💰 0 
+
+ _(Un-/locks a category, blocking it from execution._ 
+
+Parameters: 
+ 1.   **String**  categoryName ( _The name of the category_ )
+ 1.   **Boolean**  categoryLocked
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !category::categories remove | ⏳ 0s | 💰 0 
+
+ _Deletes an existing category._ 
+
+Parameters: 
+ 1.   **String**  categoryName ( _The name of the category_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !category::categories SetCooldown | ⏳ 0s | 💰 0 
+
+ _Edits an existing category._ 
+
+Parameters: 
+ 1.   **String**  categoryName ( _The name of the category_ )
+ 1.   **Single**  cooldown ( _New Cooldown in Seconds_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !category::categories SetFee | ⏳ 0s | 💰 0 
+
+ _Edits an existing category._ 
+
+Parameters: 
+ 1.   **String**  categoryName ( _The name of the category_ )
+ 1.   **Int32**  fee ( _New Fee_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## channel::channels 
+
+ ### !channel::channels SetName | ⏳ 0s | 💰 0 
+
+ _Sets Discord Text/Voice Channel Name._ 
+
+Parameters: 
+ 1.   **UInt64**  channelId ( _The affected channel id._ )
+ 1.   **String**  newName ( _The new channel name._ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !channel::channels SetTopic | ⏳ 0s | 💰 0 
+
+ _Sets Discord Text Channel Topic._ 
+
+Parameters: 
+ 1.   **UInt64**  channelId ( _The affected channel Id._ )
+ 1.   **String**  newTopic ( _The new channel topic._ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## command::commands 
+
+ ### !command::commands | ⏳ 0s | 💰 0 
+
+ _Lists existing custom commands._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !command::commands add | ⏳ 0s | 💰 0 
+
+ _Creates a new command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **String**  category ( _Category_ )
+ 1.  [Optional]  **Boolean**  embed ( _Embed on execution?_ )
+ 1.  [Optional]  **Single**  cooldown ( _Cooldown in Seconds_ )
+ 1.  [Optional]  **Int32**  fee ( _Price_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands remove | ⏳ 0s | 💰 0 
+
+ _Removes an existing command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetActions | ⏳ 0s | 💰 0 
+
+ _Edits actions of custom command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.  [Optional]  **String[]**  commands ( _New actions(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetCategory | ⏳ 0s | 💰 0 
+
+ _Adds or removes category to/from custom command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **String**  categoryName ( _Category_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetCooldown | ⏳ 0s | 💰 0 
+
+ _Edits an existing cooldown of custom command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **Single**  cooldown ( _New Cooldown in Seconds_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetEmbed | ⏳ 0s | 💰 0 
+
+ _Whether this command should be embedded on execution._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **Boolean**  embed ( _Use embedding?_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetFee | ⏳ 0s | 💰 0 
+
+ _Edits an existing cooldown of custom command._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **Int32**  fee ( _New Fee_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !command::commands SetShowInfo | ⏳ 0s | 💰 0 
+
+ _Whether this command should be embedded on execution._ 
+
+Parameters: 
+ 1.   **String**  commandName
+ 1.   **Boolean**  showInfo ( _Show Command info?_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## counter::counters 
+
+ ### !counter::counters | ⏳ 0s | 💰 0 
+
+ _Lists existing counters._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !counter::counters add | ⏳ 0s | 💰 0 
+
+ _Creates a new counter._ 
+
+Parameters: 
+ 1.   **String**  counterName ( _The name of the counter_ )
+ 1.  [Optional]  **String**  counterText ( _Text to embedd the counter into. e.g. "I ate {x} fish, today!"_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !counter::counters edit | ⏳ 0s | 💰 0 
+
+ _Edits existing counter description._ 
+
+Parameters: 
+ 1.   **String**  counterName ( _The name of the counter_ )
+ 1.   **String**  newDescription ( _The new description._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !counter::counters remove | ⏳ 0s | 💰 0 
+
+ _Removes an existing counter._ 
+
+Parameters: 
+ 1.   **String**  counterName ( _The name of the counter_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !counter::counters set | ⏳ 0s | 💰 0 
+
+ _Sets existing counter to value._ 
+
+Parameters: 
+ 1.   **String**  counterName ( _The name of the counter_ )
+ 1.   **Int32**  counterValue ( _The value the counter will be set to._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 1D, 0h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## echo 
+
+ ### !echo | ⏳ 0s | 💰 0 
+
+ _Repeats a message._ 
+
+Parameters: 
+ 1.   **String**  textToEcho ( _The text to repeat._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## echoFooter 
+
+ ### !echoFooter | ⏳ 0s | 💰 0 
+
+ _Repeats Message as a footer._ 
+
+Parameters: 
+ 1.   **String**  textToEcho ( _The text to repeat._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## echoTitle 
+
+ ### !echoTitle | ⏳ 0s | 💰 0 
+
+ _Repeats Message as a Title._ 
+
+Parameters: 
+ 1.   **String**  textToEcho ( _The text to repeat._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## event::events 
+
+ ### !event::events | ⏳ 0s | 💰 0 
+
+ _Lists action events by name._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !event::events add | ⏳ 0s | 💰 0 
+
+ _Schedules a new action event._ 
+
+Parameters: 
+ 1.   **RepetitionOption**  repeat ( _Repetition Option(Once=0, Daily=1, Weekly=2, Monthly=3, Yearly=4, Minutely=5, Hourly=6)_ )
+ 1.   **DateTime**  executeAt ( _That date the event is being executed._ )
+ 1.   **String**  eventTitle ( _The event name._ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !event::events addTimer | ⏳ 0s | 💰 0 
+
+ _Schedules a new timer event._ 
+
+Parameters: 
+ 1.   **Single**  durationInSeconds ( _Duration in seconds._ )
+ 1.   **String**  name ( _The timer name._ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !event::events get | ⏳ 0s | 💰 0 
+
+ _Gets action event info by name._ 
+
+Parameters: 
+ 1.   **String**  eventName
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !event::events remove | ⏳ 0s | 💰 0 
+
+ _Removes an action event from the schedule._ 
+
+Parameters: 
+ 1.   **String**  eventName
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !event::events set | ⏳ 0s | 💰 0 
+
+ _Sets action event infos by name._ 
+
+Parameters: 
+ 1.   **String**  eventName
+ 1.   **DateTime**  newDate
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## flickr 
+
+ ### !flickr | ⏳ 0s | 💰 0 
+
+ _Gets a picture with a certain keyword from flickr._ 
+
+Parameters: 
+ 1.   **String**  keyword
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## followtime 
+
+ ### !followtime | ⏳ 0s | 💰 0 
+
+ _Prints time the user has followed the channel._ 
+
+Parameters: 
+ 1.  [Optional]  **IUser**  user
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## help 
+
+ ### !help | ⏳ 0s | 💰 0 
+
+ _Lists available commands._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !help | ⏳ 0s | 💰 0 
+
+ _Lists detailed info for given command or group._ 
+
+Parameters: 
+ 1.   **String**  commandName
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## holiday::holidays 
+
+ ### !holiday::holidays behaviour::behaviours | ⏳ 0s | 💰 0 
+
+Parameters: 
+ 1.  [Optional]  **Int32**  maxEntries
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !holiday::holidays behaviour::behaviours get | ⏳ 0s | 💰 0 
+
+ _Gets holiday behaviour set for provided holiday._ 
+
+Parameters: 
+ 1.   **String**  holidayName ( _Name of the holiday_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !holiday::holidays behaviour::behaviours remove | ⏳ 0s | 💰 0 
+
+ _Removes holiday behaviour of provided holiday._ 
+
+Parameters: 
+ 1.   **String**  holidayName ( _Name of the holiday_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !holiday::holidays behaviour::behaviours set | ⏳ 0s | 💰 0 
+
+ _Sets holiday behaviour for provided holiday._ 
+
+Parameters: 
+ 1.   **String**  holidayName ( _Name of the holiday_ )
+ 1.   **BehaviourAction**  behaviourType ( _(StartCallback=0, EndCallback=1)_ )
+ 1.   **String[]**  commands ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !holiday::holidays is | ⏳ 0s | 💰 0 
+
+ _Is the provided day a holiday?_ 
+
+Parameters: 
+ 1.  [Optional]  **String**  day ( _Default is today._ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !holiday::holidays next | ⏳ 0s | 💰 0 
+
+ _Get the upcoming holiday._ 
+
+Parameters: 
+ 1.  [Optional]  **Int32**  entries
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## jointime 
+
+ ### !jointime | ⏳ 0s | 💰 0 
+
+ _Prints time user has been part of the guild._ 
+
+Parameters: 
+ 1.  [Optional]  **SocketUser**  user
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## layout::layouts 
+
+ ### !layout::layouts channel::channels add | ⏳ 0s | 💰 0 
+
+ _Adds channel layout to an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **String[]**  channelIds ( _ChannelId Array(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels get | ⏳ 0s | 💰 0 
+
+ _Gets channel layout of an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels list | ⏳ 0s | 💰 0 
+
+ _Lists set channels of existing layout template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels map::maps add | ⏳ 0s | 💰 0 
+
+ _Adds a map to a channel in an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **String**  channelId ( _ChannelId_ )
+ 1.   **LayoutTargetOption**  layoutTarget ( _(ChannelName=0, ChannelTopic=1)_ )
+ 1.   **IndexValuePair[]**  maps ( _{index|value}(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels map::maps get | ⏳ 0s | 💰 0 
+
+ _Gets a map of a channel in an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **String**  channelId ( _ChannelId_ )
+ 1.   **LayoutTargetOption**  layoutTarget ( _(ChannelName=0, ChannelTopic=1)_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels map::maps remove | ⏳ 0s | 💰 0 
+
+ _Removes a map from a channel in an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **String**  channelId ( _ChannelId_ )
+ 1.   **LayoutTargetOption**  layoutTarget ( _(ChannelName=0, ChannelTopic=1)_ )
+ 1.   **IndexValuePair[]**  maps ( _{index|value}(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts channel::channels remove | ⏳ 0s | 💰 0 
+
+ _Removes channel layout from an existing template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of existing template_ )
+ 1.   **IChannel**  channel
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates | ⏳ 0s | 💰 0 
+
+ _Lists all existing layout templates._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates active | ⏳ 0s | 💰 0 
+
+ _Gets the currently active template._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates apply | ⏳ 0s | 💰 0 
+
+ _Applies provided layout._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of the template_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates create | ⏳ 0s | 💰 0 
+
+ _Creates new layout template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of the template_ )
+ 1.  [Optional]  **Boolean**  autofillChannels
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates get | ⏳ 0s | 💰 0 
+
+ _Gets layout template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of the template_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates remove | ⏳ 0s | 💰 0 
+
+ _Removes layout template._ 
+
+Parameters: 
+ 1.   **String**  name ( _Name of the template_ )
+
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !layout::layouts template::templates revert | ⏳ 0s | 💰 0 
+
+ _Reverts currently active template._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## point::points 
+
+ ### !point::points | ⏳ 0s | 💰 0 
+
+ _Prints the amount of currency a user has._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !point::points add | ⏳ 0s | 💰 0 
+
+ _Adds currency to a User._ 
+
+Parameters: 
+ 1.   **Int32**  amount
+ 1.  [Optional]  **IUser**  targetUser
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points ClearMessage | ⏳ 0s | 💰 0 
+
+ _Resets 'ToString' - Message._ 
+
+Parameters: 
+ 1.   **ToStringType**  type ( _(Points=0, NotEnough=1, Transfer=2)_ )
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points get | ⏳ 0s | 💰 0 
+
+ _Prints the amount of currency a specified user has._ 
+
+Parameters: 
+ 1.   **IUser**  user
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points GetMessage | ⏳ 0s | 💰 0 
+
+ _Returns 'ToString' - Message._ 
+
+Parameters: 
+ 1.   **ToStringType**  type ( _(Points=0, NotEnough=1, Transfer=2)_ )
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points remove | ⏳ 0s | 💰 0 
+
+ _Removes currency from a User._ 
+
+Parameters: 
+ 1.   **Int32**  amount
+ 1.  [Optional]  **IUser**  targetUser
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points SetMessage | ⏳ 0s | 💰 0 
+
+ _Sets 'ToString' - Message._ 
+
+Parameters: 
+ 1.   **ToStringType**  type ( _(Points=0, NotEnough=1, Transfer=2)_ )
+ 1.   **String**  toStringMessage
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !point::points transfer | ⏳ 0s | 💰 0 
+
+ _Transfers an amount of currency to another user._ 
+
+Parameters: 
+ 1.   **Int32**  amount
+ 1.   **IUser**  targetUser
+
+
+Preconditions: 
+ 1.  GeistDesWaldes.Attributes.RequireForestUser
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## poll::polls 
+
+ ### !poll::polls | ⏳ 0s | 💰 0 
+
+ _Lists running polls._ 
+
+Parameters: 
+ 1.  [Optional]  **String**  name
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !poll::polls start | ⏳ 0s | 💰 0 
+
+ _Starts a new poll._ 
+
+Parameters: 
+ 1.   **String**  name
+ 1.   **String**  description
+ 1.   **String[]**  voteOptions ( _(e.g. "a;b;c;d")_ )
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !poll::polls stop | ⏳ 0s | 💰 0 
+
+ _Stops a running poll._ 
+
+Parameters: 
+ 1.   **String**  name
+ 1.  [Optional]  **IChannel**  channel
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !poll::polls vote | ⏳ 0s | 💰 0 
+
+ _Dummy Method for Vote Permission Check_ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## quote::quotes::citation::citations 
+
+ ### !quote::quotes::citation::citations | ⏳ 0s | 💰 0 
+
+ _Returns a random quote._ 
+
+Parameters: 
+ 1.  [Optional]  **IUser**  author
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+
+
+ ### !quote::quotes::citation::citations add | ⏳ 0s | 💰 0 
+
+ _Adds a new quote._ 
+
+Parameters: 
+ 1.   **IUser**  author
+ 1.   **String**  content
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+
+
+ ### !quote::quotes::citation::citations edit | ⏳ 0s | 💰 0 
+
+ _Edits a quote._ 
+
+Parameters: 
+ 1.   **Int32**  quoteId
+ 1.   **String**  newContent
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ### !quote::quotes::citation::citations find | ⏳ 0s | 💰 0 
+
+ _Finds a quote based on keywords._ 
+
+Parameters: 
+ 1.  [Optional]  **String**  content
+ 1.  [Optional]  **IUser**  author
+ 1.  [Optional]  **Nullable`1**  date
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+
+
+ ### !quote::quotes::citation::citations get | ⏳ 0s | 💰 0 
+
+ _Returns a quote by ID._ 
+
+Parameters: 
+ 1.   **Int32**  quoteId
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+
+
+ ### !quote::quotes::citation::citations remove | ⏳ 0s | 💰 0 
+
+ _Removes a quote._ 
+
+Parameters: 
+ 1.   **Int32**  citationID
+
+
+Preconditions: 
+ 1.  Twitch Follower OR Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator'
+
+
+ ## random 
+
+ ### !random | ⏳ 0s | 💰 0 
+
+ _Prints a randomly selected parameter._ 
+
+Parameters: 
+ 1.   **String[]**  parameters ( _(e.g. "a;b;c;d")_ )
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## SetWatchtime 
+
+ ### !SetWatchtime | ⏳ 0s | 💰 0 
+
+ _Edits watchtime of a user._ 
+
+Parameters: 
+ 1.   **Double**  timeInHours
+ 1.  [Optional]  **IUser**  targetUser
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## Shoutout 
+
+ ### !Shoutout | ⏳ 0s | 💰 0 
+
+ _Sends a twitch shoutout._ 
+
+Parameters: 
+ 1.   **IUser**  user
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## statistic::statistics 
+
+ ### !statistic::statistics command::commands create | ⏳ 0s | 💰 0 
+
+ _Adds statistic about called commands._ 
+
+Parameters: 
+ 1.   **String**  name
+ 1.   **DateTime**  start
+ 1.   **DateTime**  end
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !statistic::statistics command::commands delete | ⏳ 0s | 💰 0 
+
+ _Deletes statistic about called commands._ 
+
+Parameters: 
+ 1.   **String**  name
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !statistic::statistics command::commands get | ⏳ 0s | 💰 0 
+
+ _Get statistics for called commands._ 
+
+Parameters: 
+ 1.  [Optional]  **String**  name
+ 1.  [Optional]  **Boolean**  includeInactive
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ### !statistic::statistics command::commands startRecording | ⏳ 0s | 💰 0 
+
+ _Starts statistic about called commands._ 
+
+Parameters: 
+ 1.   **String**  name
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ### !statistic::statistics command::commands stopRecording | ⏳ 0s | 💰 0 
+
+ _Stops statistic about called commands._ 
+
+Parameters: 
+ 1.   **String**  name
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## SyncStreamCalendar 
+
+ ### !SyncStreamCalendar | ⏳ 0s | 💰 0 
+
+ _Reads the stream calendar and writes it to the respective discord channel._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+ 1.  User Permission: 'Administrator' OR User Permission: 'ManageChannels' OR Twitch Badge: 'Broadcaster | Moderator' OR Bot
+
+
+ ## today 
+
+ ### !today | ⏳ 0s | 💰 0 
+
+ _Prints a random event that happened on this day._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## until 
+
+ ### !until | ⏳ 0s | 💰 0 
+
+ _Returns the time until a certain date is reached._ 
+
+Parameters: 
+ 1.   **DateTime**  inputDate
+
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## uptime 
+
+ ### !uptime | ⏳ 0s | 💰 0 
+
+ _Prints time the stream has been online._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
+ ## watchtime 
+
+ ### !watchtime | ⏳ 0s | 💰 0 
+
+ _Prints the summed up time a user has watched._ 
+
+Parameters: 
+ \- 
+
+Preconditions: 
+ 1.  Time Joined: '0Y, 0M, 0D, 1h, 0m, 0s' OR Twitch Follower OR Bot
+
+
